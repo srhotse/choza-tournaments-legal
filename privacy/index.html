@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de Privacidad — Choza Tournaments</title>
+<meta name="description" content="Política de Privacidad y aviso de privacidad del bot de Discord Choza Tournaments.">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="bar">
+  <a class="brand" href="../"><img src="../assets/icon.svg" alt="">Choza Tournaments</a>
+  <nav><a href="../terms/">Términos</a><a href="../privacy/" aria-current="page">Privacidad</a></nav>
+</div></header>
+<main>
+<h1>Política de Privacidad</h1>
+<p class="meta">Choza Tournaments · Bot de Discord · Entrada en vigor: 27 de noviembre de 2026</p>
+
+<h2>1. Responsable del tratamiento</h2>
+<p>El responsable del tratamiento es una persona física que opera Choza Tournaments como servicio comercial en México, sin empresa constituida: <strong>Héctor Alberto Torres Martínez</strong>, con domicilio en Andador Cañaveral, casa número 27, Ampliación Infonavit Loma Bonita, C.P. 86530, Cárdenas, Tabasco, México (el «Responsable»). Contacto de privacidad: <a href="mailto:torresmartiezhectoralberto@gmail.com">torresmartiezhectoralberto@gmail.com</a>.</p>
+<p>Este documento aplica al bot de Discord <strong>Choza Tournaments</strong> (ID de aplicación <code>1560372124076605460</code>) y funciona como aviso de privacidad conforme a la legislación mexicana de protección de datos personales en posesión de particulares (ver sección 11).</p>
+
+<h2>2. Qué datos tratamos</h2>
+<p>El Bot usa únicamente el permiso de conexión «Guilds» de Discord: <strong>no lee el contenido de los mensajes de los servidores ni la lista completa de miembros</strong>. Solo recibe los datos de las interacciones que tú realizas (comandos, botones, menús y formularios) y los datos de los servidores donde está instalado. Los datos efectivamente almacenados dependen de las funciones que active cada servidor y cada torneo:</p>
+<div class="table-wrap"><table>
+<tr><th>Categoría</th><th>Datos</th><th>Origen</th></tr>
+<tr><td>Identificadores de Discord</td><td>ID de usuario de quienes crean torneos, lideran equipos, son titulares o suplentes, solicitan asistencia, verifican rangos o corrigen resultados; ID de servidor, canales, roles y mensajes que el Bot crea o configura.</td><td>Discord / acciones del usuario</td></tr>
+<tr><td>Nombres y perfil</td><td>No se guarda tu nombre de usuario ni tu avatar de forma permanente. Para mostrar rosters en transmisiones, el Bot consulta temporalmente el apodo o nombre visible del miembro y lo conserva solo en memoria unos minutos (caché de 2 a 10 minutos).</td><td>Discord</td></tr>
+<tr><td>Equipos y rosters</td><td>Nombre del equipo, logotipo (imagen cuadrada que subes), capitán, titulares, suplentes, nombre en el juego de cada integrante (cuando se registra), historial de cambios del roster (quién, cuándo y qué), canales de texto y voz creados para el equipo.</td><td>Formularios y comandos de inscripción / staff</td></tr>
+<tr><td>Cuentas de juego</td><td>En torneos que lo exigen: etiqueta («tag») de Brawl Stars y el nombre de jugador devuelto por la API oficial del juego. Solo se guardan la etiqueta y el nombre; no otros datos del perfil.</td><td>Formulario de inscripción / API de Brawl Stars</td></tr>
+<tr><td>Verificación de rango</td><td>En torneos con rango máximo: estado de verificación (pendiente, aprobado, rechazado), quién lo decidió, fecha y nota del staff.</td><td>Staff del torneo</td></tr>
+<tr><td>Torneos, enfrentamientos y resultados</td><td>Nombre, formato, fechas, cupos, reglas activadas, mapas elegidos por ronda, brackets, marcadores, ganadores, horarios programados, check-in de capitanes (fecha y hora) y avisos enviados.</td><td>Organizadores / participantes</td></tr>
+<tr><td>Solicitudes de asistencia</td><td>Motivo, descripción de hasta 1000 caracteres escrita por el solicitante, ID del solicitante, equipo y partido relacionados, estado, responsable del staff, nota y historial.</td><td>Capitanes / staff</td></tr>
+<tr><td>Cupos reservados</td><td>Nombre del equipo invitado, ID del líder (si se indica) e ID de quien creó la reserva.</td><td>Staff</td></tr>
+<tr><td>Configuración del servidor</td><td>IDs de canales y roles configurados, zona horaria, idioma, menciones, restricciones, duración de series, diseños visuales, estado de funciones habilitadas y datos de bienvenida.</td><td>Administradores</td></tr>
+<tr><td>Registros técnicos</td><td>Registros del proceso del Bot (arranque, errores, avisos de operación). Pueden incluir IDs de servidor o usuario en mensajes de operación o error. Un bloqueo interno de instancia única sin datos personales. Los registros se rotan por tamaño y solo se conservan los más recientes (ver sección 7).</td><td>Operación del Bot</td></tr>
+<tr><td>Registro de auditoría (en Discord)</td><td>Si el servidor lo configura, el Bot publica en un canal privado del staff quién realizó una acción, su resultado y un detalle corto. Se guarda en Discord, no en la base de datos del Bot.</td><td>Acciones del staff</td></tr>
+</table></div>
+<p>El Bot <strong>no solicita</strong> correo electrónico, teléfono, domicilio, contraseñas, datos financieros ni datos personales sensibles. Te pedimos no incluirlos en nombres de equipo, descripciones de asistencia ni notas.</p>
+
+<h2>3. Para qué usamos los datos</h2>
+<ul>
+<li><strong>Finalidades necesarias:</strong> operar los torneos (inscripciones, rosters, brackets, resultados, horarios, check-in, map pools); verificar permisos; evitar inscripciones duplicadas; enviar avisos y recordatorios; crear canales de equipo cuando se habilita; atender solicitudes de asistencia; mostrar bracket, enfrentamientos y rosters en imágenes y overlays de transmisión; mantener la seguridad y diagnosticar errores.</li>
+<li><strong>Mensajes directos:</strong> el Bot puede enviar mensajes directos a jugadores (por ejemplo, recordatorios de partido) y al administrador del servidor al instalarse (guía inicial), salvo que el servidor lo prohíba mediante sus restricciones. Si tienes los DM cerrados, simplemente no se entregan.</li>
+<li><strong>No</strong> vendemos ni compartimos datos con fines publicitarios, ni elaboramos perfiles comerciales. No hay finalidades secundarias.</li>
+</ul>
+
+<h2>4. Qué se hace público</h2>
+<p>Los organizadores publican en Discord y en transmisiones (OBS, redes) información del torneo: nombres de equipo, logotipos, brackets, marcadores, campeón y, en algunos casos, nombres visibles de los integrantes en el overlay del draft. El Bot expone una API de solo lectura para esos overlays que contiene nombres de equipo, logotipos, marcadores y estructura del bracket, sin credenciales ni datos de contacto. La ruta que incluye integrantes de un enfrentamiento está protegida con una clave de servicio y solo es consultada por el servidor del overlay del organizador. Si no quieres aparecer en transmisiones, díselo a la organización del torneo.</p>
+
+<h2>5. Con quién se comparten o procesan los datos</h2>
+<div class="table-wrap"><table>
+<tr><th>Servicio</th><th>Función</th><th>Datos</th></tr>
+<tr><td>Discord Inc.</td><td>Plataforma donde opera el Bot</td><td>Todo lo que el Bot publica o recibe en Discord. Se rige por la <a href="https://discord.com/privacy" rel="noopener">política de Discord</a>.</td></tr>
+<tr><td>MongoDB Atlas (MongoDB, Inc.)</td><td>Base de datos principal de producción</td><td>Todas las categorías almacenadas de la sección 2. La región del clúster no se ha confirmado a la fecha de este aviso; se indicará aquí cuando se confirme.</td></tr>
+<tr><td>HostUp (servidor virtual)</td><td>Alojamiento del Bot y de los overlays; el servidor está en Estocolmo, Suecia</td><td>Ejecución del Bot y de los overlays, y sus registros técnicos.</td></tr>
+<tr><td>Cloudinary</td><td>Almacenamiento de imágenes de producción</td><td>Logotipos de equipos subidos por usuarios (imagen únicamente) e imágenes de mapas.</td></tr>
+<tr><td>Supercell (API de Brawl Stars)</td><td>Validación de etiquetas de jugador</td><td>La etiqueta consultada; se recibe el nombre de jugador. Solo en torneos con validación por API.</td></tr>
+<tr><td>Overlays del torneo (bracket, draft, enfrentamientos)</td><td>Páginas para transmisión, operadas por el Responsable en el mismo servidor de HostUp, con HTTPS</td><td>Leen del Bot datos públicos del torneo (sección 4). El overlay de enfrentamientos guarda en el servidor su estado (equipos, logotipos y marcadores) y el del draft guarda el estado de la sesión de draft y la configuración de su panel; ambos paneles de operador están protegidos con contraseña. El bracket de producción no guarda datos propios.</td></tr>
+</table></div>
+<p>Estos proveedores son servicios necesarios para operar el Bot. Los datos se tratan fuera de México (por ejemplo, el servidor está en Suecia y Discord, MongoDB y Cloudinary son empresas extranjeras), por lo que al usar el Bot aceptas esas transferencias, indispensables para prestar el servicio. Fuera de lo anterior no transferimos datos a terceros, salvo requerimiento de autoridad competente conforme a la ley.</p>
+
+<h2>6. Almacenamiento y medidas de seguridad</h2>
+<p>Medidas que el Responsable aplica actualmente:</p>
+<ul>
+<li>Las credenciales del Bot y de la base de datos se mantienen fuera del código, en archivos de configuración del servidor con permisos restringidos.</li>
+<li>El acceso administrativo al servidor es por llave criptográfica (no por contraseña) y el servidor tiene un cortafuegos que limita los puertos de entrada. Los overlays se sirven por HTTPS.</li>
+<li>Los comandos de gestión del Bot se limitan por permisos y roles de Discord. El Bot no menciona a nadie por defecto y cada servidor puede restringir la creación de canales y roles y los mensajes directos.</li>
+<li>La API pública de overlays es de solo lectura, limita los orígenes permitidos y no entrega datos personales; la ruta de rosters exige una clave de servicio. Los paneles de operador de los overlays están protegidos con contraseña.</li>
+<li>Los logotipos se validan (formato, tamaño y proporción) y se normalizan antes de guardarse.</li>
+<li>Se realizan respaldos manuales de la base de datos antes de cambios importantes; el más reciente fue validado el 27 de noviembre de 2026. <strong>Todavía no existe un calendario de respaldos periódicos automáticos.</strong></li>
+<li>Se retiró una credencial administrativa de la base de datos que se consideró expuesta.</li>
+</ul>
+<p>Ningún sistema es totalmente invulnerable y no podemos garantizar seguridad absoluta. Si ocurre una vulneración que afecte significativamente tus derechos patrimoniales o morales, te lo informaremos por un medio disponible (por ejemplo, el servidor de soporte o un mensaje directo) para que puedas tomar medidas.</p>
+
+<h2>7. Conservación y eliminación</h2>
+<ul>
+<li><strong>El Bot no elimina datos automáticamente.</strong> Los datos permanecen almacenados hasta que se eliminan manualmente. Esto incluye el fin de un torneo y la expulsión del Bot de un servidor, que no borran lo ya guardado.</li>
+<li><strong>Plazo de conservación:</strong> el Responsable no ha fijado todavía un plazo específico. Los datos se conservan mientras sean necesarios para operar los torneos y consultar su historial, y se eliminan cuando lo solicitas o cuando el Responsable hace una revisión manual. Si se fija un plazo, se publicará en esta página.</li>
+<li><strong>Cómo se elimina hoy:</strong> el staff autorizado de un servidor puede reiniciar un torneo (elimina sus equipos, enfrentamientos y horarios), dar de baja equipos o inscripciones y reemplazar logotipos; el Responsable puede eliminar registros directamente en la base de datos y en el servicio de imágenes cuando atiende una solicitud.</li>
+<li><strong>Datos que requieren eliminación manual por el Responsable:</strong> los logotipos que quedan en el servicio de imágenes tras reiniciar un torneo, las solicitudes de asistencia, la configuración del servidor y los registros de auditoría que el servidor guardó en Discord.</li>
+<li><strong>Registros técnicos:</strong> el servidor los rota por tamaño (hasta 3 archivos de 10 MB por servicio) y solo conserva los más recientes; no hay un plazo fijo en días.</li>
+<li>La caché de nombres visibles dura minutos y se pierde al reiniciar el Bot.</li>
+<li>Lo ya publicado en Discord, en capturas o en transmisiones está fuera del control del Bot.</li>
+</ul>
+
+<h2 id="derechos">8. Tus derechos y cómo ejercerlos</h2>
+<p>Puedes solicitar el <strong>acceso</strong> a tus datos, su <strong>rectificación</strong>, <strong>cancelación</strong> (eliminación) u <strong>oposición</strong> a su tratamiento (derechos ARCO), y revocar tu consentimiento cuando proceda. Envía tu solicitud a <a href="mailto:torresmartiezhectoralberto@gmail.com">torresmartiezhectoralberto@gmail.com</a> indicando:</p>
+<ul>
+<li>tu nombre y tu ID de usuario de Discord (para ubicar tus datos);</li>
+<li>qué derecho ejerces y sobre qué datos (por ejemplo, equipo y torneo);</li>
+<li>cualquier elemento que facilite localizarlos.</li>
+</ul>
+<p>Podemos pedirte que acredites que eres titular de la cuenta de Discord (por ejemplo, escribiendo desde esa cuenta o mostrando tu ID de usuario). Atendemos las solicitudes manualmente: buscamos tu ID de Discord en la base de datos y en el servicio de imágenes, y corregimos o eliminamos lo que proceda. Te comunicaremos nuestra determinación dentro de los veinte días siguientes a recibir tu solicitud y, si procede, la haremos efectiva dentro de los quince días siguientes a esa comunicación; ambos plazos pueden ampliarse una vez cuando existan causas justificadas, conforme a la ley. También puedes pedir al staff de tu torneo que corrija tu roster o te dé de baja.</p>
+<p>La eliminación puede limitarse cuando el dato deba conservarse por una obligación legal o sea necesario para el torneo en curso. Lo ya publicado en Discord o en transmisiones no puede retirarse desde el Bot.</p>
+
+<h2>9. Menores de edad</h2>
+<p>El Bot no está dirigido a personas menores de la edad mínima de uso de Discord y no solicita su edad. Si eres madre, padre o tutor y crees que un menor aportó datos que deban eliminarse, escríbenos a <a href="mailto:torresmartiezhectoralberto@gmail.com">torresmartiezhectoralberto@gmail.com</a>.</p>
+
+<h2>10. Cambios a esta política</h2>
+<p>Publicaremos aquí cualquier cambio con su nueva fecha de entrada en vigor y, si es sustancial, lo comunicaremos por un medio razonable.</p>
+
+<h2>11. Legislación aplicable y autoridad</h2>
+<p>Este aviso se rige por la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, publicada en el Diario Oficial de la Federación el 20 de marzo de 2025, y su normativa aplicable. Si consideras que tu derecho a la protección de datos ha sido vulnerado, puedes acudir a la Secretaría Anticorrupción y Buen Gobierno, autoridad competente en la materia conforme a esa ley, que asumió las funciones del extinto INAI.</p>
+
+<h2>12. Contacto</h2>
+<p>Privacidad: <a href="mailto:torresmartiezhectoralberto@gmail.com">torresmartiezhectoralberto@gmail.com</a> · Términos de uso: <a href="../terms/">Términos y Condiciones</a>.</p>
+</main>
+<footer>Choza Tournaments · <a href="../terms/">Términos</a> · <a href="../privacy/">Privacidad</a><br>No afiliado a Discord Inc. ni a Supercell.</footer>
+</body>
+</html>
